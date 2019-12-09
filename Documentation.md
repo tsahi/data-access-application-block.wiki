@@ -10,4 +10,4 @@ _This page and pages below this hierarchy are copied from the original Enterpris
 # Contributing
 * Contributing Code
 * Project Guidelines
-* Coding Conventions
+* [Coding Conventions](CodingConventions)
