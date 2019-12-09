@@ -36,7 +36,7 @@ var product = (Product)GetProduct();
 var values = GetProducts();
 ```
 
-Example of the source code style
+## Example of the source code style
 ```csharp
 using System;
 using System.Collections.Generic;
