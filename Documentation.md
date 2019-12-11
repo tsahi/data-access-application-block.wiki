@@ -8,6 +8,6 @@ _This page and pages below this hierarchy are copied from the original Enterpris
 * Getting and building EntLib Runtime
 
 # Contributing
-* Contributing Code
+* [Contributing Code](ContributingCode)
 * Project Guidelines
 * [Coding Conventions](CodingConventions)
