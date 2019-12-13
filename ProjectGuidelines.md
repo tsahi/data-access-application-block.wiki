@@ -1,4 +1,4 @@
-###### Documentation Go ProjectGuidelines
+###### Documentation > ProjectGuidelines
 # Project Guidelines
 ## Developer Workflow
 Developers should use the following workflow when working on items.
