@@ -9,5 +9,5 @@ _This page and pages below this hierarchy are copied from the original Enterpris
 
 # Contributing
 * [Contributing Code](ContributingCode)
-* Project Guidelines
+* [Project Guidelines](ProjectGuidelines)
 * [Coding Conventions](CodingConventions)
