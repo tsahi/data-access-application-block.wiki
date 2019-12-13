@@ -25,7 +25,7 @@ Please use these guidelines when creating new issues in the Issue Tracker:
 ## How Issues Are Triaged
 We’ll be using the following process to triage bugs in the issue tracker:
 
-* Anybody can open a new bug or feature.
+* Anybody can open a new bug or feature request.
 * During the regular triages run by the project team, we’ll confirm and approve bugs for future work (marked as Active).
 * If there is a bug you feel strongly about and want to work on, but it hasn’t yet been triaged, please post a message in the issue.
 * You can choose to work on any Active bug, that is Unassigned.
