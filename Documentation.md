@@ -5,7 +5,7 @@ _This page and pages below this hierarchy are copied from the original Enterpris
 * [Producer's Blog](https://blogs.msdn.microsoft.com/agile/tag/entlib/)
 
 # Working with the code base
-* Getting and building EntLib Runtime
+* [Getting and building EntLib Runtime](BuildingEntlib)
 
 # Contributing
 * [Contributing Code](ContributingCode)
