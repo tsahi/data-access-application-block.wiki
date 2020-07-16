@@ -4,3 +4,7 @@ Version 7.0
 * replace System.Data.SqlClient with Microsoft.Data.SqlClient
 * Support .NET Core, as well as .NET Framework
 * Expose [Database](../blob/master/source/Src/Data/Database.cs) class as interface, for easy mocking and injecting.
+
+Version 8.0
+* Support more database engines (MySql?)
+* Split to database-specific packages
