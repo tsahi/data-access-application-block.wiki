@@ -6,5 +6,5 @@ Version 7.0
 * Expose [Database](../blob/master/source/Src/Data/Database.cs) class as interface, for easy mocking and injecting.
 
 Version 8.0
-* Support more database engines (MySql?)
+* Support more database engines (MySql? SQLite?)
 * Split to database-specific packages
